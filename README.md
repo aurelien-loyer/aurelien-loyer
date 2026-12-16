@@ -3,11 +3,12 @@
 </p>
 
 <p align="center">
-  <a href="https://aurelien-loyer.dev"><img src="https://img.shields.io/badge/Portfolio-aurelien--loyer.dev-131313?style=flat-square&labelColor=131313&color=2F6FA3" alt="Portfolio" /></a>
-  <a href="https://cayo.re"><img src="https://img.shields.io/badge/Cayo-cayo.re-131313?style=flat-square&labelColor=131313&color=4FB08F" alt="Cayo" /></a>
-  <a href="https://www.linkedin.com/in/aurelien-loyer-epi/"><img src="https://img.shields.io/badge/LinkedIn-aurelien--loyer--epi-131313?style=flat-square&logo=linkedin&logoColor=E8DDC7&labelColor=131313&color=2F6FA3" alt="LinkedIn" /></a>
-  <a href="mailto:aurelienloyer.pro@gmail.com"><img src="https://img.shields.io/badge/Email-aurelienloyer.pro-131313?style=flat-square&logo=gmail&logoColor=E8DDC7&labelColor=131313&color=E8384F" alt="Email" /></a>
-  <img src="https://img.shields.io/badge/Disponible-stage%20avril%202027-131313?style=flat-square&labelColor=131313&color=4FB08F" alt="Disponible pour un stage à partir d'avril 2027" />
+  <a href="https://aurelien-loyer.dev"><img src="assets/btn-portfolio.svg" height="40" alt="Portfolio · aurelien-loyer.dev" /></a>
+  <a href="https://cayo.re"><img src="assets/btn-cayo.svg" height="40" alt="Cayo · cayo.re" /></a>
+  <a href="https://www.linkedin.com/in/aurelien-loyer-epi/"><img src="assets/btn-linkedin.svg" height="40" alt="LinkedIn" /></a>
+  <a href="mailto:aurelienloyer.pro@gmail.com"><img src="assets/btn-email.svg" height="40" alt="Me contacter par e-mail" /></a>
+  <br />
+  <img src="assets/btn-dispo.svg" height="40" alt="Disponible pour un stage à partir d'avril 2027" />
 </p>
 
 <br />
